@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Club Pilates Hingham — Hingham, MA</title>
+<meta name="description" content="Full-body, low-impact reformer classes across four levels — with a free intro class to find yours.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#f7f6f3; --panel:#ffffff; --accent:#1d7a8c; --text:#26292b; --muted:#6e7477; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { background:var(--bg); color:var(--text); font-family:'Inter',sans-serif; line-height:1.6; }
+h1,h2,h3 { font-family:'Sora',serif; line-height:1.15; }
+a { color:var(--accent); text-decoration:none; }
+nav { position:sticky; top:0; z-index:10; display:flex; justify-content:space-between; align-items:center;
+  padding:1rem 6vw; background:color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter:blur(12px);
+  border-bottom:1px solid color-mix(in srgb, var(--text) 10%, transparent); }
+nav .logo { font-family:'Sora',serif; font-size:1.15rem; letter-spacing:.04em; color:var(--text); }
+nav .links a { margin-left:1.6rem; color:var(--muted); font-size:.92rem; }
+nav .links a.btn { color:#f7f6f3; }
+.btn { display:inline-block; background:var(--accent); color:#fff; padding:.8rem 1.9rem;
+  border-radius:999px; font-weight:600; letter-spacing:.03em; transition:transform .15s ease, opacity .15s; }
+.btn:hover { transform:translateY(-2px); opacity:.92; }
+.btn.ghost { background:transparent; border:1.5px solid var(--accent); color:var(--accent); }
+header { min-height:88vh; display:flex; flex-direction:column; justify-content:center; padding:8vh 6vw;
+  background:
+    radial-gradient(1100px 500px at 85% -10%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 60%),
+    radial-gradient(700px 420px at -10% 110%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 55%); }
+header .kicker { color:var(--accent); text-transform:uppercase; letter-spacing:.28em; font-size:.8rem; font-weight:600; margin-bottom:1.2rem; }
+header h1 { font-size:clamp(2.4rem,6vw,4.6rem); max-width:15ch; margin-bottom:1.4rem; }
+header p { max-width:52ch; color:var(--muted); font-size:1.12rem; margin-bottom:2.2rem; }
+header .actions { display:flex; gap:1rem; flex-wrap:wrap; }
+section { padding:10vh 6vw; }
+.section-label { color:var(--accent); text-transform:uppercase; letter-spacing:.24em; font-size:.78rem; font-weight:600; margin-bottom:.8rem; }
+section h2 { font-size:clamp(1.7rem,3.6vw,2.6rem); margin-bottom:2.4rem; max-width:22ch; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1.4rem; }
+.card { background:var(--panel); border:1px solid color-mix(in srgb, var(--text) 8%, transparent);
+  border-radius:18px; padding:2rem 1.8rem; transition:transform .18s ease, border-color .18s; }
+.card:hover { transform:translateY(-4px); border-color:color-mix(in srgb, var(--accent) 55%, transparent); }
+.card h3 { font-size:1.2rem; margin-bottom:.7rem; color:var(--text); }
+.card p { color:var(--muted); font-size:.98rem; }
+.stats { display:flex; gap:3.4rem; flex-wrap:wrap; margin-top:3rem; }
+.stat .num { display:block; font-family:'Sora',serif; font-size:2.4rem; color:var(--accent); }
+.stat .lbl { color:var(--muted); font-size:.9rem; text-transform:uppercase; letter-spacing:.1em; }
+.about { background:var(--panel); }
+.about .inner { max-width:68ch; }
+.about p { color:var(--muted); font-size:1.08rem; margin-bottom:1.2rem; }
+.cta-band { text-align:center; background:
+  linear-gradient(color-mix(in srgb, var(--accent) 12%, var(--bg)), var(--bg)); }
+.cta-band h2 { margin:0 auto 1.2rem; }
+.cta-band p { color:var(--muted); max-width:50ch; margin:0 auto 2rem; }
+footer { padding:5vh 6vw 6vh; border-top:1px solid color-mix(in srgb, var(--text) 10%, transparent);
+  display:flex; justify-content:space-between; gap:2rem; flex-wrap:wrap; }
+footer .col p { color:var(--muted); font-size:.95rem; }
+footer .logo { font-family:'Sora',serif; font-size:1.1rem; margin-bottom:.6rem; }
+.note { width:100%; margin-top:2.5rem; color:color-mix(in srgb, var(--muted) 70%, transparent); font-size:.8rem; }
+@media (max-width:640px) { nav .links a:not(.btn) { display:none; } .stats { gap:2rem; } }
+</style>
+</head>
+<body>
+<nav>
+  <span class="logo">Club Pilates Hingham</span>
+  <span class="links">
+    <a href="#services">Classes</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a class="btn" href="#contact">Book a Free Intro</a>
+  </span>
+</nav>
+<header>
+  <div class="kicker">Reformer Pilates for Every Body</div>
+  <h1>Pilates that meets you at your level.</h1>
+  <p>Full-body, low-impact reformer classes across four levels — with a free intro class to find yours.</p>
+  <div class="actions">
+    <a class="btn" href="#contact">Book a Free Intro</a>
+    <a class="btn ghost" href="#services">Explore Classes</a>
+  </div>
+</header>
+<section id="services">
+  <div class="section-label">Classes</div>
+  <h2>Four levels. Endless progress.</h2>
+  <div class="grid"><div class="card"><h3>Reformer Flow</h3><p>The foundation: full-body reformer classes that build strength and control.</p></div><div class="card"><h3>Cardio Sculpt</h3><p>Jumpboard-driven intervals that raise the heart rate, not the impact.</p></div><div class="card"><h3>Restore &amp; Suspend</h3><p>Recovery-focused and TRX-blended formats to balance hard training.</p></div><div class="card"><h3>Free Intro Class</h3><p>A no-pressure 30-minute session to experience the reformer and meet the team.</p></div></div>
+</section>
+<section class="about" id="about">
+  <div class="inner">
+    <div class="section-label">About</div>
+    <h2>Strength, flexibility, and a studio that knows your name</h2>
+    <p>Club Pilates Hingham brings boutique reformer training to the South Shore with certified instructors, modern equipment, and memberships that flex with your schedule.</p>
+    <div class="stats"><div class="stat"><span class="num">4</span><span class="lbl">Class Levels</span></div><div class="stat"><span class="num">Free</span><span class="lbl">Intro Class</span></div><div class="stat"><span class="num">500hr</span><span class="lbl">Trained Instructors</span></div></div>
+  </div>
+</section>
+<section class="cta-band" id="contact">
+  <h2>Your first class is free. Your excuse isn&#x27;t.</h2>
+  <p>Book the intro, feel the reformer difference, and find your level.</p>
+  <a class="btn" href="#contact">Book a Free Intro</a>
+</section>
+<footer>
+  <div class="col">
+    <div class="logo">Club Pilates Hingham</div>
+    <p>Hingham, MA</p>
+  </div>
+  <div class="col"><p>Hingham, MA</p></div>
+  <p class="note">Concept design — built as a free visual demo. Not affiliated with or endorsed by Club Pilates Hingham.</p>
+</footer>
+</body>
+</html>
